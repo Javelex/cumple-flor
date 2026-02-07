@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    overflow: hidden;
+
+    background-image: url("Sunflower.png.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    background:white;
+    padding: 40px;
+    border-radius:20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+h1{
+    color: #888;
+    margin-bottom: 20px;
+}
+.signature {
+    margin-top: 30px;
+    font-style: italic;
+    color: #555;
+}
+.cake {
+    margin-top: 20px;
+    font-size: 36px;
+    display: inline-block;
+    animation: heartbeat 1.6s ease-in-out infinite;
+}
+@keyframes heartbeat {
+    0% { transform: scale(1); }
+    15% { transform: scale(1.15); }
+    30% { transform: scale(1); }
+    45% { transform: scale(1.12); }
+    60% { transform: scale(1); }
+    100% { transform: scale(1); }
+}
+.wave {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 200%;
+    height: 160px;
+
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 100% 100% 0 0;
+
+    animation: waveMove 18s linear infinite;
+    z-index: 1;
+}
+@keyframes waveove {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+.card {
+    position: relative;
+    z-index: 2;
+
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(6px);
+
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+@keyframes waveMove {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+.cat {
+    position: absolute;
+    font-size: 26px;
+    animation: float 6s ease-in-out infinite;
+    opacity: 0.9;
+}
+
+.cat.one {
+    left: 15%;
+    top: 20%;
+}
+.cat.two {
+    right: 18%;
+    top: 35%;
+    animation-delay: 1.5s;
+}
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+.details {
+    margin-top: 15px;
+    font-size: 22px;
+    opacity: 0.85;
+}
